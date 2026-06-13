@@ -1,4 +1,3 @@
-# Bridging-React-with-Non-React-Libraries-Chart.js-Integration-
 
 # Building an Application Safety Net with Error Boundaries in React
 
