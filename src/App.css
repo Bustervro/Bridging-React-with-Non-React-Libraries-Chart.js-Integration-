@@ -1,0 +1,28 @@
+.app {
+  font-family: Arial, sans-serif;
+  padding: 30px;
+  text-align: center;
+}
+
+.card {
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 15px auto;
+  max-width: 600px;
+}
+
+.fallback {
+  border: 2px solid red;
+  background-color: #ffe5e5;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 15px auto;
+  max-width: 600px;
+}
+
+.buttons button {
+  margin: 6px;
+  padding: 10px 15px;
+  cursor: pointer;
+}
